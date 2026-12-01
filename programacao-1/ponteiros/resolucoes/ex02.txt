@@ -1,0 +1,6 @@
+(a) Válida	
+(b) Inválida
+(c) Válida	
+(d) Válida	
+(e) Válida	
+(f) Válida
